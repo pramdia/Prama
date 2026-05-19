@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Muhammad Ayodia Prama</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #5D69BE, #C89FEB);
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px;
+    background: rgba(0,0,0,0.3);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.95);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+/* SECTION */
+.section {
+    display: none;
+}
+
+.active {
+    display: block;
+}
+
+/* HOME */
+.hero {
+    text-align: center;
+}
+
+.hero img {
+    width: 150px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+/* FORM */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+    <a onclick="showPage('home')">Home</a>
+    <a onclick="showPage('about')">About</a>
+    <a onclick="showPage('contact')">Contact</a>
+</nav>
+
+<div class="container">
+
+<!-- HOME -->
+<div id="home" class="section active card hero">
+    <img src="foto.jpg">
+
+    <h1>Muhammad Ayodia Prama</h1>
+    <p>Siswa SMA | 16 Tahun</p>
+
+    <h2>Overview</h2>
+    <p>
+        Halo! Saya Muhammad Ayodia Prama, siswa kelas XI jurusan IPA dengan peminatan Informatika.
+        Website ini saya buat sebagai tugas projek untuk mempelajari HTML dan CSS.
+    </p>
+    <p>
+        Saya memiliki ketertarikan pada dunia teknologi dan ingin mengembangkan kemampuan saya
+        dalam membuat website serta desain digital yang menarik.
+    </p>
+</div>
+
+<!-- ABOUT -->
+<div id="about" class="section card">
+    <h1>Tentang Saya</h1>
+
+    <p>
+        Saya adalah seorang pelajar berusia 16 tahun yang saat ini sedang menempuh pendidikan di tingkat SMA kelas XI.
+        Saya memilih jurusan IPA dengan peminatan Informatika karena memiliki minat yang besar terhadap perkembangan teknologi
+        di era digital saat ini.
+    </p>
+
+    <p>
+        Ketertarikan saya terhadap dunia teknologi dimulai sejak saya mengenal komputer dan internet.
+        Dari pengalaman tersebut, saya mulai penasaran bagaimana sebuah website dapat dibuat dan ditampilkan
+        dengan tampilan yang menarik. Hal ini mendorong saya untuk mulai mempelajari dasar-dasar HTML dan CSS.
+    </p>
+
+    <p>
+        Dalam proses belajar, saya tidak hanya memahami teori, tetapi juga mencoba membuat berbagai project sederhana,
+        salah satunya adalah website pribadi ini. Dengan membuat website ini, saya belajar menyusun struktur halaman,
+        mengatur tampilan, serta meningkatkan kreativitas dalam desain.
+    </p>
+
+    <p>
+        Selain itu, saya juga memiliki minat di bidang kreatif seperti editing video dan menggambar digital.
+        Kegiatan tersebut membantu saya dalam mengembangkan kemampuan visual serta membuat konten digital
+        yang lebih menarik dan komunikatif.
+    </p>
+
+    <p>
+        Saya berharap ke depannya dapat terus mengembangkan kemampuan saya di bidang teknologi,
+        khususnya dalam pengembangan website dan aplikasi. Saya juga ingin menciptakan karya yang bermanfaat
+        serta dapat digunakan oleh banyak orang.
+    </p>
+
+    <p>
+        Dengan semangat belajar yang tinggi, saya yakin dapat meningkatkan kemampuan saya secara bertahap
+        dan mencapai tujuan saya di masa depan dalam bidang teknologi informasi.
+    </p>
+
+    <h2>Biodata</h2>
+    <ul>
+        <li>Nama: Muhammad Ayodia Prama</li>
+        <li>Umur: 16 Tahun</li>
+        <li>Kelas: XI-B</li>
+        <li>Jurusan: IPA</li>
+    </ul>
+
+    <h2>Hobi & Minat</h2>
+    <ul>
+        <li>Editing video</li>
+        <li>Menggambar</li>
+        <li>Belajar coding</li>
+        <li>Membuat konten digital</li>
+        <li>Bermain game</li>
+    </ul>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="section card">
+    <h1>Contact</h1>
+
+    <p>
+        Halaman ini disediakan sebagai sarana komunikasi antara saya dengan pengunjung website.
+        Anda dapat menghubungi saya melalui formulir yang tersedia di bawah ini untuk menyampaikan
+        pesan, pertanyaan, maupun saran yang membangun.
+    </p>
+
+    <p>
+        Formulir ini merupakan bagian dari latihan dalam pembuatan website menggunakan HTML.
+        Melalui form ini, saya belajar bagaimana membuat input data seperti nama, email, dan pesan.
+        Kedepannya, form ini dapat dikembangkan menggunakan JavaScript agar lebih interaktif
+        serta dapat memproses data secara otomatis.
+    </p>
+
+    <p>
+        Saya sangat terbuka terhadap kritik dan saran, karena hal tersebut dapat membantu saya
+        untuk terus berkembang, khususnya dalam bidang teknologi dan pembuatan website.
+        Setiap masukan yang diberikan akan menjadi bahan evaluasi untuk memperbaiki dan
+        meningkatkan kualitas website ini.
+    </p>
+
+    <p>
+        Selain menggunakan form ini, Anda juga dapat menghubungi saya melalui kontak lain
+        seperti email dan media komunikasi yang tersedia. Saya akan berusaha untuk merespon
+        setiap pesan yang masuk dengan sebaik mungkin.
+    </p>
+
+    <p>
+        Terima kasih telah mengunjungi website saya. Semoga website ini dapat memberikan
+        gambaran mengenai proses belajar saya dalam bidang teknologi.
+    </p>
+
+    <form>
+        <label>Nama</label>
+        <input type="text">
+
+        <label>Email</label>
+        <input type="email">
+
+        <label>Pesan</label>
+        <textarea></textarea>
+
+        <button>Kirim</button>
+    </form>
+
+    <h2>Kontak Lain</h2>
+    <p>Email: ayodia@email.com</p>
+    <p>WhatsApp: 08xxxxxxxxxx</p>
+</div>
+
+</div>
+
+<script>
+function showPage(page) {
+    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+    document.getElementById(page).classList.add('active');
+}
+</script>
+
+</body>
+</html>
